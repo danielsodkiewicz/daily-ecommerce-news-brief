@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Daily Ecommerce News Brief</title>
+    <link>https://danielsodkiewicz.github.io/daily-ecommerce-news-brief/</link>
+    <language>en-us</language>
+    <description>Daily updates from ecommerce. Every morning around 6 AM Pacific, a short brief on the last 24 hours: Amazon, Walmart, TikTok Shop, eBay, Shopify and other marketplaces, shipping and carrier changes, fees and policies, and what it means for online sellers.</description>
+    <itunes:author>Daily Ecommerce News Brief</itunes:author>
+    <itunes:summary>Daily updates from ecommerce. Every morning around 6 AM Pacific, a short brief on the last 24 hours: Amazon, Walmart, TikTok Shop, eBay, Shopify and other marketplaces, shipping and carrier changes, fees and policies, and what it means for online sellers.</itunes:summary>
+    <itunes:subtitle>Your morning brief on marketplaces, shipping and seller news</itunes:subtitle>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Business">
+      <itunes:category text="Entrepreneurship"/>
+    </itunes:category>
+    <itunes:category text="News">
+      <itunes:category text="Business News"/>
+    </itunes:category>
+    <itunes:image href="https://danielsodkiewicz.github.io/daily-ecommerce-news-brief/cover.jpg"/>
+    <atom:link href="https://danielsodkiewicz.github.io/daily-ecommerce-news-brief/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Daily Ecommerce News Brief — Monday, December 21</title>
+      <description>UPS 2027 rates take effect today, Amazon partners with AI assistant Instinct, and TikTok Shop prepares a warehouse-mismatch fee for early 2027.
+
+Sources:
+- UPS 2027 rates effective December 21, 2026: https://si.ups.com/us/en/support/shipping-support/shipping-costs-rates
+- Amazon and Instinct partnership, Reuters, December 21, 2026: https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/
+- TikTok Shop shipping exception guide updated December 20, 2026, reported December 21, 2026: https://www.etailrocket.com/blog/tiktok-shipping-warehouse-mismatch-fee</description>
+      <enclosure url="https://danielsodkiewicz.github.io/daily-ecommerce-news-brief/episodes/daily-ecommerce-news-brief-monday-december-21-2026-12-21.mp3" length="3971300" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-230ff11b-5ef3-47be-b0e9-8c01cd8501b8</guid>
+      <pubDate>Mon, 21 Dec 2026 17:21:20 GMT</pubDate>
+      <itunes:author>Daily Ecommerce News Brief</itunes:author>
+      <itunes:duration>04:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
