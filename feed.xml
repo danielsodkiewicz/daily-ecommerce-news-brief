@@ -18,6 +18,25 @@
     <itunes:image href="https://danielsodkiewicz.github.io/daily-ecommerce-news-brief/cover.jpg"/>
     <atom:link href="https://danielsodkiewicz.github.io/daily-ecommerce-news-brief/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Daily Ecommerce News Brief — Tuesday, December 22</title>
+      <description>Shopify launches Shell, Walmart holiday cutoffs close in, plus a Tuesday catch-up on last week: Stripe agent referral fees, Depop drop-off shipping, BigCommerce AI tools, and New York City delivery licensing.
+
+Sources:
+- Shopify, Meet Shell, December 21, 2026: https://www.shopify.com/news/introducing-shell
+- Retail Dive, Walmart last-minute holiday delivery, December 21, 2026: https://www.retaildive.com/news/walmart-last-minute-holiday-shopping-delivery-options/886436/
+- Walmart, express delivery through Christmas Eve, December 16, 2026: https://corporate.walmart.com/news/2026/12/last-minute-holiday-shopping
+- PYMNTS, Stripe lets AI shopping agents take a cut of sales, December 18, 2026: https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/
+- Value Added Resource, Depop makes Drop-off mandatory, December 18, 2026: https://www.valueaddedresource.net/depop-drop-off-mandatory/
+- Commerce.com, BigCommerce Companion and Smart Edits, December 16, 2026: https://www.commerce.com/press/commerce-introduces-new-ai-tools-that-help-merchants-run-their-bigcommerce-stores-faster-smarter-and-more-efficiently/
+- City of New York, Delivery Protection Act passage, December 17, 2026: https://www.nyc.gov/site/dca/news/086-26/mayor-mamdani-celebrates-historic-passage-delivery-protection-act</description>
+      <enclosure url="https://danielsodkiewicz.github.io/daily-ecommerce-news-brief/episodes/daily-ecommerce-news-brief-tuesday-december-22-2026-12-22.mp3" length="5832932" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-68f69e84-e87b-4d2f-a1b8-ca673932b234</guid>
+      <pubDate>Tue, 22 Dec 2026 14:11:57 GMT</pubDate>
+      <itunes:author>Daily Ecommerce News Brief</itunes:author>
+      <itunes:duration>06:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Daily Ecommerce News Brief — Monday, December 21</title>
       <description>UPS 2027 rates take effect today, Amazon partners with AI assistant Instinct, and TikTok Shop prepares a warehouse-mismatch fee for early 2027.
 
